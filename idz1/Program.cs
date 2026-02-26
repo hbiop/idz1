@@ -6,7 +6,10 @@ namespace idz1
 {
     internal class Program
     {
-
+        /// <summary>
+        /// Проверка ввода пользователя
+        /// </summary>
+        /// <returns></returns>
         public static int CheckUserEnter()
         {
             int userNumber = -1;
@@ -30,6 +33,12 @@ namespace idz1
             }
             return userNumber;
         }
+        /// <summary>
+        /// Проверка на то, угадалли пользователь число
+        /// </summary>
+        /// <param name="userNumber"></param>
+        /// <param name="number"></param>
+        /// <returns></returns>
         public static bool CheckTheGuesing(int userNumber, int number)
         {
             if (userNumber > number)
@@ -50,6 +59,14 @@ namespace idz1
                 return true;
             }
         }
+        /// <summary>
+        /// Подсчет статистики
+        /// </summary>
+        /// <param name="min"></param>
+        /// <param name="max"></param>
+        /// <param name="counter"></param>
+        /// <param name="count"></param>
+        /// <param name="countGame"></param>
         public static void CountStatistics(ref int min,ref int max, int counter,ref int count,ref int countGame)
         {
             if (min == 0 || min > counter) min = counter;
@@ -58,7 +75,11 @@ namespace idz1
             countGame++;
         }
 
-
+        /// <summary>
+        /// Генерация случайного числа
+        /// </summary>
+        /// <param name="rnd"></param>
+        /// <returns></returns>
         public static int RandomNumber(Random rnd)
         {
             return rnd.Next(1, 100);
